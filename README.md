@@ -2,6 +2,6 @@
 **Nama**: Brandon David \
 **NIM**: 2481001 \
 **Kelas**: Teknik Informatika \
-**Mata Kuliah**: Pemrograman Berorientasi Objek \
+**Mata Kuliah**: Pemrograman Berorientasi Objek
 
 ## Catatan Pembelajaran
