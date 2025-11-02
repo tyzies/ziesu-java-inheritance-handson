@@ -17,6 +17,9 @@ public class BasicInheritancePractice {
         //   merk: "Toyota", warna: "Hitam", tahun: 2022, jumlahPintu: 4, jenisBahanBakar: "Bensin"
         // - Panggil method displayInfo()
         // - Panggil method nyalakanAC()
+        Mobil mobil = new Mobil("Toyota", "Hitam", 2022, 4, "Bensin");
+        mobil.displayInfo();
+        mobil.nyalakanAC();
 
         // Ekspektasi Output:
         // Constructor Kendaraan dipanggil
@@ -35,6 +38,10 @@ public class BasicInheritancePractice {
         // - Panggil method displayInfo()
         // - Panggil method klakson()
         // - Panggil method lakukanWheely()
+        Motor motor = new Motor("Honda", "Merah", 2023, "Sport");
+        motor.displayInfo();
+        motor.klakson();
+        motor.lakukanWheely();
 
         // Ekspektasi Output:
         // Constructor Kendaraan dipanggil
@@ -54,6 +61,8 @@ public class BasicInheritancePractice {
         // - Buat object Truk dengan parameter:
         //   merk: "Mitsubishi", warna: "Putih", tahun: 2021, kapasitasMuatan: 5.0, jumlahRoda: 6
         // - Panggil method displayInfo()
+        Truk truk = new Truk("Mitsubishi", "Putih", 2021, 5.0, 6);
+        truk.displayInfo();
 
         // Ekspektasi Output:
         // Constructor Kendaraan dipanggil
@@ -69,6 +78,7 @@ public class BasicInheritancePractice {
         // - Panggil method klakson() dari object Truk
         // - Method klakson() di Truk harus memanggil super.klakson() terlebih dahulu
         // - Kemudian tambahkan suara klakson truk yang lebih keras
+        truk.klakson();
 
         // Ekspektasi Output:
         // Tin tin!
@@ -83,6 +93,9 @@ public class BasicInheritancePractice {
         //   jenisBahanBakar: "Bensin", turbo: true, kecepatanMaksimal: 320
         // - Panggil method displayInfo()
         // - Panggil method aktifkanTurbo()
+        MobilSport mobilSport = new MobilSport("Ferrari", "Merah", 2024, 2, "Bensin", true, 320);
+        mobilSport.displayInfo();
+        mobilSport.aktifkanTurbo();
 
         // Ekspektasi Output:
         // Constructor Kendaraan dipanggil
@@ -106,6 +119,10 @@ public class BasicInheritancePractice {
         // - Cek apakah mobilSport instanceof Mobil
         // - Cek apakah mobilSport instanceof Kendaraan
         // - Cek apakah mobilSport instanceof Object
+        System.out.println("mobilSport instanceof MobilSport? " + (mobilSport instanceof MobilSport));
+        System.out.println("mobilSport instanceof Mobil? " + (mobilSport instanceof Mobil));
+        System.out.println("mobilSport instanceof Kendaraan?  " + (mobilSport instanceof Kendaraan));
+        System.out.println("mobilSport instanceof Object? " + (mobilSport instanceof Object));
 
         // Ekspektasi Output:
         // mobilSport instanceof MobilSport: true
@@ -117,6 +134,8 @@ public class BasicInheritancePractice {
         // - Coba akses property protected (merk, warna, tahunProduksi) dari child class -> BISA
         // - Coba akses property private (nomorRangka) langsung dari child class -> TIDAK BISA
         // - Gunakan getter untuk akses private property
+        System.out.println("Protected property (merk): " + mobilSport.merk);
+        System.out.println("Private property via getter (nomorRangka): " + mobilSport.getNomorRangka());
 
         // Ekspektasi Output:
         // Protected property (merk): Ferrari
